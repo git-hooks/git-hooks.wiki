@@ -1,0 +1,1 @@
+Why I choose to use golang to implement [git-hooks](http://github.com/git-hooks/git-hooks)
