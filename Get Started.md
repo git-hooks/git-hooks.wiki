@@ -2,7 +2,7 @@
 
 * git-hooks: The tool created by this repo
 * trigger: Hook type such as pre-commit and commit-msg
-hook: Specific hook
+* hook: Specific hook
 
 git-hooks is at stage of able to manage client-side hooks, it will support server-side hooks future.
 
