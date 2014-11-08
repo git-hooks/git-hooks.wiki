@@ -1,1 +1,55 @@
-blanblanblan
+## Terminology
+
+git-hooks: The tool created by this repo
+trigger: Hook type such as pre-commit and commit-msg
+hook: Specific hook
+
+git-hooks is at stage of able to manage client-side hooks, it will support server-side hooks future.
+
+git-hooks is a fork of [icefox/git-hooks](https://github.com/icefox/git-hooks), and [managing-project-user-and-global-git.html](http://benjamin-meyer.blogspot.jp/2010/06/managing-project-user-and-global-git.html) tells much of what git-hooks pretend to do. Through, I will explain it with the new feature comes with git-hooks.
+
+## scope
+git-hooks try to reduce hooks copy and symbolic link by properly manage them.
+
+Take pre-commit hook as an example, when git triggers pre-commit, git-hooks route the execution to `githooks` directory under the repo directory, `~/.githooks` directory under home directory and directory configured by `git config --set --global hooks.global`.
+
+These three directories are referred as `project` scope, `user` scope and `global` scope.
+
+`project` scope hooks reside under repo directory, example layout is
+
+```
+some-project
+└── githooks
+    └── pre-commit
+        └── check
+```
+
+When triggers pre-commit, all hooks under `githooks/pre-commit` will be executed.
+
+By `project` scope, we can add project related hooks into version control and separate them into multi files.
+
+`user` scope hooks reside under home directory with the name of `.githooks`, the same directory structure as `project` scope hooks. It allow you to setup personal hooks for all your projects.
+
+`global` scope hooks is configured via `hooks.global` entry in git configuration file. When configured, it is possible for multi user in the same machine share the same hooks.
+
+Wait a minute, what if I want to have a hook for a particular project and particular user. It can't being added in version control and can't being added into `user` scope directory. The solution is `semi` scope.
+
+`semi` scope actually reside inside `project` scope,
+
+```
+some-project
+└── githooks
+    ├── .gitignore
+    ├── _pre-commit
+    │   └── anothercheck
+    └── pre-commit
+        └── check
+```
+
+Actually when git triggers pre-commit, all hooks under `githooks/pre-commit` **and** `git-hooks/_pre-commit` will be executed.
+
+In order to setup hook as user related, `.gitignore` should be written as
+
+    _*
+
+## community hook
