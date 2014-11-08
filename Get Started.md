@@ -21,13 +21,15 @@ git-hooks try to reduce hooks copy and symbolic link by properly manage them.
 
 Take pre-commit hook as an example, when git triggers pre-commit, git-hooks route the execution to `githooks` directory under the repo directory, `~/.githooks` directory under home directory and directory configured by `git config --set --global hooks.global`.
 
-These three directories are referred as `project` scope, `user` scope and `global` scope.
+These three directories are called `project` scope, `user` scope and `global` scope.
 
 `project` scope hooks reside under repo directory, example layout is
 
 ```
 some-project
 └── githooks
+    ├── commit-msg
+    │   └── check2
     └── pre-commit
         └── check
 ```
