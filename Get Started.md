@@ -10,7 +10,9 @@ git-hooks is a fork of [icefox/git-hooks](https://github.com/icefox/git-hooks), 
 
 ## Usage
 
-Run `git hooks install` to tell a git repo to use git-hooks. Stop using git-hooks by `git hooks uninstall`.
+Run `git hooks install` to tell a git repo to use git-hooks.
+
+Stop using git-hooks by `git hooks uninstall`.
 
 List all scope of hooks by execute `git hooks` directly. See below for what scope is.
 
