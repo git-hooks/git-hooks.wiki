@@ -8,13 +8,13 @@ git-hooks is a fork of [icefox/git-hooks](https://github.com/icefox/git-hooks), 
 * trigger: Hook type such as pre-commit and commit-msg
 * hook: Specific hook
 
-## usage
+## Usage
 
 Run `git hooks install` to tell a git repo to use git-hooks. Stop using git-hooks by `git hooks uninstall`.
 
 List all scope of hooks by execute `git hooks` directly. See below for what scope is.
 
-## scope
+## Scope
 git-hooks try to reduce hooks copy and symbolic link by properly manage them.
 
 Take pre-commit hook as an example, when git triggers pre-commit, git-hooks route the execution to `githooks` directory under the repo directory, `~/.githooks` directory under home directory and directory configured by `git config --set --global hooks.global`.
@@ -58,7 +58,7 @@ In order to setup hook as user related, `.gitignore` should be written as
 
     _*
 
-## community hook
+## Community hook
 git-hooks differ from [icefox/git-hooks](https://github.com/icefox/git-hooks) by enabling community hooks.
 
 Take pre-commit and `project` scope hooks as an example, when git triggers pre-commit, besides from scanning `githooks`, git-hooks also read `githooks.json`, example `githooks.json` is
