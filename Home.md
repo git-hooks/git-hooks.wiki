@@ -1,1 +1,3 @@
-[Why golang?](why-golang)
+* [Get Started](Get-Started)
+* [Community hooks](Community-hooks)
+* [Why golang](Why-golang)
