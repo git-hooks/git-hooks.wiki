@@ -2,26 +2,25 @@ git-hooks is at stage of able to manage client-side hooks, it will support serve
 
 git-hooks is a fork of [icefox/git-hooks](https://github.com/icefox/git-hooks), and [managing-project-user-and-global-git.html](http://benjamin-meyer.blogspot.jp/2010/06/managing-project-user-and-global-git.html) tells much of what git-hooks pretend to do. Through, I will explain it with the new feature comes with git-hooks.
 
-### Terminology
+## Terminology
 
 * git-hooks: The tool created by this repo
 * trigger: Hook type such as pre-commit and commit-msg
 * hook: Specific hook
 
-### Usage
+## Usage
 
 Run `git hooks install` to tell a git repo to use git-hooks. Stop using git-hooks by `git hooks uninstall`.
 
 List all scope of hooks by execute `git hooks` directly. See below for what scope is.
 
-### Scope
+## Scope
 git-hooks try to reduce hooks copy and symbolic link by properly manage them.
 
 Take pre-commit hook as an example, when git triggers pre-commit, git-hooks route the execution to `githooks` directory under the repo directory, `~/.githooks` directory under home directory and directory configured by `git config --set --global hooks.global`.
 
 These three directories are referred as `project` scope, `user` scope and `global` scope.
 
-#### Project Scope
 `project` scope hooks reside under repo directory, example layout is
 
 ```
@@ -35,15 +34,12 @@ When triggers pre-commit, all hooks under `githooks/pre-commit` will be executed
 
 By `project` scope, we can add project related hooks into version control and separate them into multi files.
 
-#### User Scope
 `user` scope hooks reside under home directory with the name of `.githooks`, the same directory structure as `project` scope hooks. It allow you to setup personal hooks for all your projects.
 
-#### Global Scope
 `global` scope hooks is configured via `hooks.global` entry in git configuration file. When configured, it is possible for multi user in the same machine share the same hooks.
 
 Wait a minute, what if I want to have a hook for a particular project and particular user. It can't be added in version control and can't be added into `user` scope directory. The solution is `semi` scope.
 
-#### Semi Scope
 `semi` scope actually reside inside `project` scope,
 
 ```
@@ -62,7 +58,7 @@ In order to setup hook as user related, `.gitignore` should be written as
 
     _*
 
-### Community hook
+## Community hook
 git-hooks differ from [icefox/git-hooks](https://github.com/icefox/git-hooks) by enabling community hooks.
 
 Take pre-commit and `project` scope hooks as an example, when git triggers pre-commit, besides from scanning `githooks`, git-hooks also read `githooks.json`, example `githooks.json` is
