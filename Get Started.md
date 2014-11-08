@@ -21,6 +21,7 @@ Take pre-commit hook as an example, when git triggers pre-commit, git-hooks rout
 
 These three directories are referred as `project` scope, `user` scope and `global` scope.
 
+### Project Scope
 `project` scope hooks reside under repo directory, example layout is
 
 ```
@@ -34,12 +35,15 @@ When triggers pre-commit, all hooks under `githooks/pre-commit` will be executed
 
 By `project` scope, we can add project related hooks into version control and separate them into multi files.
 
+### User Scope
 `user` scope hooks reside under home directory with the name of `.githooks`, the same directory structure as `project` scope hooks. It allow you to setup personal hooks for all your projects.
 
+### Global Scope
 `global` scope hooks is configured via `hooks.global` entry in git configuration file. When configured, it is possible for multi user in the same machine share the same hooks.
 
 Wait a minute, what if I want to have a hook for a particular project and particular user. It can't be added in version control and can't be added into `user` scope directory. The solution is `semi` scope.
 
+### Semi Scope
 `semi` scope actually reside inside `project` scope,
 
 ```
