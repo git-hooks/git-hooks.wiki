@@ -52,12 +52,6 @@ home
 
 `global` scope hooks is configured via `hooks.global` entry in git configuration file. When configured, it is possible for multi user in the same machine share the same hooks.
 
-In ~/.gitconfig
-```
-[hooks]
-	global = /Users/cattail/.globalhooks
-```
-
 ```
 home
 └── someuser
@@ -66,6 +60,12 @@ home
         │   └── check2
         └── pre-commit
             └── check
+```
+
+And in ~/.gitconfig
+```
+[hooks]
+	global = /Users/cattail/.globalhooks
 ```
 
 Wait a minute, what if I want to have a hook for a particular project and particular user. It can't be added in version control and can't be added into `user` scope directory. The solution is `semi` scope.
