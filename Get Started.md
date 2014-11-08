@@ -58,6 +58,8 @@ In order to setup hook as user related, `.gitignore` should be written as
 
     _*
 
+![scope](assets/scope.png)
+
 ## Community hook
 git-hooks differ from [icefox/git-hooks](https://github.com/icefox/git-hooks) by enabling community hooks.
 
