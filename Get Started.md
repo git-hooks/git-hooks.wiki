@@ -106,6 +106,6 @@ Take pre-commit and `project` scope hooks as an example, when git triggers pre-c
 }
 ```
 
-Hooks under `"pre-commit"` field will be executed, it is organized as git repo, the repo will be clone into `~/.hooks` directory under your home directory if it's not exists already.
+Hooks under `"pre-commit"` field will be executed, it is organized as git repo, the repo will be clone into `~/.hooks` directory under your home directory if it's not yet exists.
 
 See [Community hooks](https://github.com/git-hooks/git-hooks/wiki/Community-hooks) for more info.
