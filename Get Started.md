@@ -40,7 +40,33 @@ By `project` scope, we can add project related hooks into version control and se
 
 `user` scope hooks reside under home directory with the name of `.githooks`, the same directory structure as `project` scope hooks. It allow you to setup personal hooks for all your projects.
 
+```
+home
+└── someuser
+    └── .githooks
+        ├── commit-msg
+        │   └── check2
+        └── pre-commit
+            └── check
+```
+
 `global` scope hooks is configured via `hooks.global` entry in git configuration file. When configured, it is possible for multi user in the same machine share the same hooks.
+
+In ~/.gitconfig
+```
+[hooks]
+	global = /Users/cattail/.globalhooks
+```
+
+```
+home
+└── someuser
+    └── .globalhooks
+        ├── commit-msg
+        │   └── check2
+        └── pre-commit
+            └── check
+```
 
 Wait a minute, what if I want to have a hook for a particular project and particular user. It can't be added in version control and can't be added into `user` scope directory. The solution is `semi` scope.
 
