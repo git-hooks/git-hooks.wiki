@@ -29,9 +29,11 @@ These three directories are called `project` scope, `user` scope and `global` sc
 some-project
 └── githooks
     ├── commit-msg
+    │   └── check
     │   └── check2
     └── pre-commit
         └── check
+        └── check2
 ```
 
 When triggers pre-commit, all hooks under `githooks/pre-commit` will be executed.
@@ -45,9 +47,11 @@ home
 └── someuser
     └── .githooks
         ├── commit-msg
+        │   └── check
         │   └── check2
         └── pre-commit
             └── check
+            └── check2
 ```
 
 `global` scope hooks is configured via `hooks.global` entry in git configuration file. When configured, it is possible for multi user in the same machine share the same hooks.
@@ -57,9 +61,11 @@ home
 └── someuser
     └── .globalhooks
         ├── commit-msg
+        │   └── check
         │   └── check2
         └── pre-commit
             └── check
+            └── check2
 ```
 
 And in ~/.gitconfig
@@ -77,9 +83,14 @@ some-project
 └── githooks
     ├── .gitignore
     ├── _pre-commit
-    │   └── anothercheck
+    │   └── check
+    │   └── check2
+    ├── commit-msg
+    │   └── check
+    │   └── check2
     └── pre-commit
         └── check
+        └── check2
 ```
 
 Actually when git triggers pre-commit, all hooks under `githooks/pre-commit` **and** `git-hooks/_pre-commit` will be executed.
