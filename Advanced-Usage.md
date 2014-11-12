@@ -1,6 +1,6 @@
 ## Directory based hook
 
-Commonly hook is an executable file
+Normally hook is an executable file
 
 ```
 githooks
