@@ -101,8 +101,6 @@ In order to setup hook as user related, `.gitignore` should be written as
 
     _*
 
-![xmind](assets/xmind.png)
-
 ## Community hook
 git-hooks differ from [icefox/git-hooks](https://github.com/icefox/git-hooks) by enabling community hooks.
 
@@ -122,3 +120,5 @@ Take pre-commit and `project` scope hooks as an example, when git triggers pre-c
 Hooks under `"pre-commit"` field will be executed, it is organized as git repo, the repo will be clone into `~/.hooks` directory under your home directory if it's not yet exists.
 
 See [Community hooks](https://github.com/git-hooks/git-hooks/wiki/Community-hooks) for more info.
+
+![xmind](assets/xmind.png)
