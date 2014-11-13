@@ -1,0 +1,1 @@
+* Exclude: Allow user or global scope directory to exclude particular project
