@@ -19,7 +19,7 @@ List all scope of hooks by execute `git hooks` directly. See below for what scop
 ## Scope
 git-hooks try to reduce hooks copy and symbolic link by properly manage them.
 
-Take pre-commit hook as an example, when git triggers pre-commit, git-hooks route the execution to `githooks` directory under the repo directory, `~/.githooks` directory under home directory and directory configured by `git config --set --global hooks.global`.
+Take pre-commit hook as an example, when git triggers pre-commit, git-hooks route the execution to `githooks` directory under the repo directory, `~/.githooks` directory under home directory and directory configured by `git config --set --system hooks.global`.
 
 These three directories are called `project` scope, `user` scope and `global` scope.
 
@@ -54,24 +54,26 @@ home
             └── check2
 ```
 
-`global` scope hooks is configured via `hooks.global` entry in git configuration file. When configured, it is possible for multi user in the same machine share the same hooks.
+`global` scope hooks is configured via `hooks.global` entry in git system wide configuration file. When configured, it is possible for multi user in the same machine share the same hooks.
 
 ```
-home
-└── someuser
-    └── .globalhooks
-        ├── commit-msg
-        │   └── check
-        │   └── check2
-        └── pre-commit
-            └── check
-            └── check2
+usr
+└── local
+    └── share
+        └── githooks
+            ├── commit-msg
+            │   └── check
+            │   └── check2
+            └── pre-commit
+                └── check
+                └── check2
 ```
 
-And in ~/.gitconfig
+And in git system configuration file (maybe /etc/gitconfig or /usr/local/etc/gitconfig, use `git config --system --set hooks.global` to setup)
+
 ```
 [hooks]
-	global = /Users/cattail/.globalhooks
+	global = /usr/local/share/githooks
 ```
 
 Wait a minute, what if I want to have a hook for a particular project and particular user. It can't be added in version control and can't be added into `user` scope directory. The solution is `semi` scope.
