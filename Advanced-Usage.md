@@ -85,3 +85,27 @@ The same format for `global` scope exclude,
     }
 }
 ```
+
+```json
+{
+    "cattail": {
+        "553ec650fd4f90003774e2ff00b10bc9aa9ec802": {
+            "pre-commit": "*"
+        }
+    }
+}
+```
+
+```json
+{
+    "cattail": {
+        "553ec650fd4f90003774e2ff00b10bc9aa9ec802": "*"
+    }
+}
+```
+
+```json
+{
+    "cattail": "*"
+}
+```
