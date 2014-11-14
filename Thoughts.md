@@ -1,1 +1,8 @@
-* Exclude: Allow user or global scope directory to exclude particular project
+## Exclude
+Allow user or global scope directory to exclude particular project
+
+Problem
+1. how to identify a particular repo? the remote of the __same__ repo maybe different
+
+Solution
+1. Identify by the [SHA of first commit](http://stackoverflow.com/questions/5188914/how-to-show-first-commit-by-git-log)
