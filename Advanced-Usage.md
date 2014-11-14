@@ -29,22 +29,22 @@ githooks
 git-hooks will scan for executable file name with trigger name,
 in the above example, `pre-commit.js`
 
-## Exclude
+## Excludes
 git-hooks allow `user` and `global` scope exclude particular user or project.
 
 For example, exclude a particular project `git-hooks` from using `pre-commit` hook `is_late` in `user` scope, because I work afterwork to support `git-hooks`,
 
-Put `exclude.json` file in `~/.githooks`,
+Put `excludes.json` file in `~/.githooks`,
 
 ```
 .githooks
-├── exclude.json
+├── excludes.json
 └── pre-commit
     ├── is_late
     └── test
 ```
 
-And here is the `exclude.json`
+And here is the `excludes.json`
 
 ```json
 {
