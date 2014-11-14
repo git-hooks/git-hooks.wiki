@@ -109,3 +109,13 @@ The same format for `global` scope exclude,
     "cattail": "*"
 }
 ```
+
+```json
+{
+    "*": {
+        "553ec650fd4f90003774e2ff00b10bc9aa9ec802": {
+            "pre-commit": ["test"]
+        }
+    }
+}
+```
