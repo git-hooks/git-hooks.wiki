@@ -3,6 +3,7 @@
 * [How it works](How-it-works)
 * [Community hooks](Community-hooks)
 * [Why golang](Why-golang)
+* [Thoughts](Thoughts)
 
 中文
 * [新手入门](新手入门)
