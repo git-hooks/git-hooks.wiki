@@ -1,5 +1,4 @@
 ## Directory based hook
-
 Normally hook is an executable file
 
 ```
@@ -32,7 +31,7 @@ in the above example, `pre-commit.js`
 ## Excludes
 git-hooks allow `user` and `global` scope exclude particular user or project.
 
-For example, exclude a particular project `git-hooks` from using `pre-commit` hook `is_late` in `user` scope, because I work afterwork to support `git-hooks`,
+For example, exclude project `git-hooks` from using `pre-commit` hook `is_late` in `user` scope, because I want to commit even it's late.
 
 Put `excludes.json` file in `~/.githooks`,
 
@@ -44,7 +43,7 @@ Put `excludes.json` file in `~/.githooks`,
     └── test
 ```
 
-And here is the `excludes.json`
+The content of `excludes.json`
 
 ```json
 {
@@ -54,7 +53,7 @@ And here is the `excludes.json`
 }
 ```
 
-To identify a repo, git-hooks use the first SHA of the repo, you can get it by execute `git hooks id`.
+To identify a repo, git-hooks use the first commit SHA of the repo, you can get it by execute `git hooks id`.
 
 To exclude all `pre-commit` hooks,
 
