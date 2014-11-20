@@ -3,6 +3,7 @@
 * [How it works](How-it-works)
 * [Community hooks](Community-hooks)
 * [Why golang](Why-golang)
+* [Roadmap](Roadmap)
 * [Thoughts](Thoughts)
 
 中文
