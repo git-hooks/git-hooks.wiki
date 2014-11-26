@@ -7,6 +7,7 @@ git-hooks is a fork of [icefox/git-hooks](https://github.com/icefox/git-hooks), 
 * git-hooks: The tool created by this repo
 * trigger: Hook type such as pre-commit and commit-msg
 * hook: Specific hook
+* community hook: common used hook. In the source code of `git-hooks`, it also referred as `contrib` hook.
 
 ## Usage
 
