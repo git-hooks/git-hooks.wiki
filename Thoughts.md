@@ -8,3 +8,8 @@ Problem
 Solution
 
 1. Identify by the [SHA of first commit](http://stackoverflow.com/questions/5188914/how-to-show-first-commit-by-git-log)
+
+## Support additional arugment with community hook
+Example `githooks.json` file
+
+```json
