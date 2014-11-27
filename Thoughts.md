@@ -13,3 +13,14 @@ Solution
 Example `githooks.json` file
 
 ```json
+{
+    "pre-commit": {
+        "github.com/git-hooks/contrib": [
+            ["golint", "--verbose"],
+            "whitespace",
+            "bashlint"
+        ]
+    }
+}
+
+```
