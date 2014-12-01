@@ -24,3 +24,6 @@ Example `githooks.json` file
 }
 
 ```
+
+## Server side hook
+Check [whether current directory is bare repo](http://stackoverflow.com/questions/1830701/how-do-i-check-if-a-repository-is-bare).
