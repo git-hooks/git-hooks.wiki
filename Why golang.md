@@ -2,7 +2,7 @@ Why do I write [git-hooks](https://github.com/git-hooks/git-hooks) in Go? Origin
 
 I abandon bash partly because it offers less than desirable performance, but more importantly, The git-hooks I have in mind contains a central registry for handling contrib hooks registration  distribution and installation. These features are pretty hard to implement in bash alone.
 
-As a front-end developer I am quite familiar with JavaScript. The reason why I choose not to use JavaScript is that git-hooks should be less dependent. With very simple setups, it could work on any machine, not just on front-end environment. If implemented in as Node.js, git-hooks would require user to have Node.js installed in the first place.
+As a front-end developer I am quite familiar with JavaScript. The reason why I choose not to use JavaScript is that git-hooks should be less dependent. With very simple setups, it could work on any machine, not just on front-end environment. If implemented in Node.js, git-hooks would require user to have Node.js installed in the first place.
 
 Alternatively, I could rewrite it using C or C++, but I want to give Go a try. Go has a better ecosystem. With C I have to manually download libraries then manage them, which is not really productive.
 
