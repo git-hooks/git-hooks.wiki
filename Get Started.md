@@ -111,7 +111,7 @@ Take pre-commit and `project` scope hooks as an example, when git triggers pre-c
 {
     "pre-commit": {
         "github.com/git-hooks/contrib": [
-            "bash_syntax",
+            "bashlint",
             "jshint"
         ]
     }
