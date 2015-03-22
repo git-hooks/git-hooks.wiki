@@ -1,13 +1,20 @@
-git-hooks is at a stage of able to manage client-side hooks, it will support server-side hooks future.
+git-hooks is currently at the stage of managing client-side hooks. It will support server-side hooks future.
 
-git-hooks is a fork of [icefox/git-hooks](https://github.com/icefox/git-hooks), and [managing-project-user-and-global-git.html](http://benjamin-meyer.blogspot.jp/2010/06/managing-project-user-and-global-git.html) tells much of what git-hooks pretend to do. Through, I will explain it with the new feature comes with git-hooks.
+git-hooks is a fork of [icefox/git-hooks][]. The article “[Managing Project, User, and Global git hooks][]” explains much of the purpose of using git-hooks. 
+
+Below, I will explain git-hooks as well as the new features in this fork.
+
+
+[icefox/git-hooks]: https://github.com/icefox/git-hooks
+[Managing Project, User, and Global git hooks]: http://benjamin-meyer.blogspot.jp/2010/06/managing-project-user-and-global-git.html
+
 
 ## Terminology
 
-* git-hooks: The tool created by this repo
-* trigger: Hook type such as pre-commit and commit-msg
-* hook: Specific hook
-* community hook: common used hook. In the source code of `git-hooks`, it also referred as `contrib` hook.
+* __git-hooks:__ The tool created by this repo
+* __trigger:__ Hook type (such as `pre-commit` and `commit-msg`)
+* __hook:__ Specific hook
+* __community hook:__ a commonly used hook. Also referred to as `contrib` hooks in the source code.
 
 ## Usage
 
@@ -17,14 +24,15 @@ Stop using git-hooks by `git hooks uninstall`.
 
 List all scope of hooks by execute `git hooks` directly. See below for what scope is.
 
+
 ## Scope
 git-hooks try to reduce hooks copy and symbolic link by properly manage them.
 
-Take pre-commit hook as an example, when git triggers pre-commit, git-hooks route the execution to `githooks` directory under the repo directory, `~/.githooks` directory under home directory and directory configured by `git config --set --system hooks.global`.
+Take `pre-commit` hook as an example. When git triggers `pre-commit`, git-hooks routes the execution to `githooks` directory under the repo directory, `~/.githooks` directory under home directory, and directory configured by `git config --set --system hooks.global`.
 
-These three directories are called `project` scope, `user` scope and `global` scope.
+These three directories are called `project` scope, `user` scope, and `global` scope.
 
-`project` scope hooks reside under repo directory, example layout is
+`project` scope hooks reside under repo directory. Here’s an example layout:
 
 ```
 some-project
