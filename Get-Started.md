@@ -1,4 +1,4 @@
-git-hooks is currently at the stage of managing client-side hooks. It will support server-side hooks future.
+git-hooks is currently at the stage of managing client-side hooks. It will support server-side hooks in the future.
 
 git-hooks is a fork of [icefox/git-hooks][]. The article “[Managing Project, User, and Global git hooks][]” explains much of the purpose of using git-hooks. 
 
