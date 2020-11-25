@@ -31,7 +31,7 @@ Take `pre-commit` hook as an example. When git triggers `pre-commit`, git-hooks 
 
 1. `githooks` directory under the repo directory,
 1. `~/.githooks` directory under home directory, and 
-1. the directory configured by `git config --set --system hooks.global`.
+1. the directory configured by `git config --add --system hooks.global`.
 
 These three directories are called `project` scope, `user` scope, and `global` scope.
 
@@ -83,7 +83,7 @@ usr
 
 Git's system configuration is usually found in `/etc/gitconfig` or `/usr/local/etc/gitconfig`.
 
-Use `git config --system --set hooks.global` to setup your global hooks directory.
+Use `git config --system --add hooks.global` to setup your global hooks directory.
 
 ```
 [hooks]
